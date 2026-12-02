@@ -1,0 +1,26 @@
+{
+  "name": "apu-gdgoc-gameshow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "APU GDGoC Gameshow - a local Jeopardy-style quiz game",
+  "scripts": {
+    "start": "concurrently -k -n server,web -c yellow,cyan \"node server/index.js\" \"vite\"",
+    "server": "node server/index.js",
+    "web": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/oswald": "^5.3.0",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "vite": "^8.4.0"
+  }
+}

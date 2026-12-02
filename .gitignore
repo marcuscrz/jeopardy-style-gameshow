@@ -1,1 +1,5 @@
 SPEC.md
+node_modules/
+dist/
+games/*.bak
+games/*.tmp

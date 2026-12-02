@@ -1,0 +1,55 @@
+{
+  "title": "GDGoC Tech Trivia",
+  "categories": [
+    {
+      "name": "Google",
+      "tiles": [
+        { "question": "This Google product is the world's most used web browser.", "answer": "Chrome", "questionImage": null, "answerImage": null },
+        { "question": "Google's original name, chosen by Larry Page and Sergey Brin in 1996.", "answer": "BackRub", "questionImage": null, "answerImage": null },
+        { "question": "The name \"Google\" is a play on this word for the number 1 followed by 100 zeros.", "answer": "Googol", "questionImage": null, "answerImage": null },
+        { "question": "Google's parent company, formed in a 2015 restructuring.", "answer": "Alphabet", "questionImage": null, "answerImage": null },
+        { "question": "Android versions were once named after these, alphabetically, from Cupcake to Pie.", "answer": "Desserts / sweet treats", "questionImage": null, "answerImage": null }
+      ]
+    },
+    {
+      "name": "Web Dev",
+      "tiles": [
+        { "question": "HTML stands for this.", "answer": "HyperText Markup Language", "questionImage": null, "answerImage": null },
+        { "question": "This CSS layout model uses \"justify-content\" and \"align-items\" along a main and cross axis.", "answer": "Flexbox", "questionImage": null, "answerImage": null },
+        { "question": "This HTTP status code means \"Not Found\".", "answer": "404", "questionImage": null, "answerImage": null },
+        { "question": "In JavaScript, this operator checks equality without type coercion.", "answer": "=== (strict equality)", "questionImage": null, "answerImage": null },
+        { "question": "This browser security policy blocks a page from reading responses from a different origin unless the server allows it.", "answer": "Same-origin policy (relaxed with CORS)", "questionImage": null, "answerImage": null }
+      ]
+    },
+    {
+      "name": "Mobile & Flutter",
+      "tiles": [
+        { "question": "Flutter apps are written in this Google-made programming language.", "answer": "Dart", "questionImage": null, "answerImage": null },
+        { "question": "In Flutter, almost everything you see on screen is one of these.", "answer": "A widget", "questionImage": null, "answerImage": null },
+        { "question": "Google's modern, declarative UI toolkit for native Android.", "answer": "Jetpack Compose", "questionImage": null, "answerImage": null },
+        { "question": "Developers press \"r\" in the terminal to use this Flutter feature that applies code changes without restarting the app.", "answer": "Hot reload", "questionImage": null, "answerImage": null },
+        { "question": "This Google-designed language became the preferred language for Android development in 2019.", "answer": "Kotlin (Google announced \"Kotlin-first\"; it was designed by JetBrains)", "questionImage": null, "answerImage": null }
+      ]
+    },
+    {
+      "name": "Cloud & AI",
+      "tiles": [
+        { "question": "Google's backend-as-a-service platform offering Firestore, Authentication and Hosting.", "answer": "Firebase", "questionImage": null, "answerImage": null },
+        { "question": "Google's family of multimodal AI models, launched in December 2023.", "answer": "Gemini", "questionImage": null, "answerImage": null },
+        { "question": "This open-source container orchestration system was originally designed at Google.", "answer": "Kubernetes", "questionImage": null, "answerImage": null },
+        { "question": "Google's open-source machine learning library, released in 2015.", "answer": "TensorFlow", "questionImage": null, "answerImage": null },
+        { "question": "\"Attention Is All You Need\", the 2017 Google paper, introduced this neural network architecture.", "answer": "The Transformer", "questionImage": null, "answerImage": null }
+      ]
+    },
+    {
+      "name": "Dev Life",
+      "tiles": [
+        { "question": "The command to save your staged changes to a Git repository with a message.", "answer": "git commit (-m \"message\")", "questionImage": null, "answerImage": null },
+        { "question": "Explaining your code line by line to this bath-time toy is a famous debugging technique.", "answer": "A rubber duck", "questionImage": null, "answerImage": null },
+        { "question": "The first \"computer bug\" found in 1947 was literally one of these, stuck in a relay.", "answer": "A moth", "questionImage": null, "answerImage": null },
+        { "question": "In programming, \"DRY\" stands for this.", "answer": "Don't Repeat Yourself", "questionImage": null, "answerImage": null },
+        { "question": "GDGoC stands for this.", "answer": "Google Developer Groups on Campus", "questionImage": null, "answerImage": null }
+      ]
+    }
+  ]
+}
