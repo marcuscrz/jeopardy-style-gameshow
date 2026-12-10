@@ -33,10 +33,11 @@ Host controls:
 | Back to board | **Esc** or the "Back to board" button |
 | Award the open tile | Click a team's name. Clicking a different team moves the points (steals); clicking the same team again takes them back |
 | Manual adjustment | **−100 / +100** under each team (scores never go below 0) |
+| Reopen a tile (went back to the board too early) | Click the played tile again. It reopens on both screens and keeps any points already awarded |
 | Undo an accidental tile click | Right-click the played tile on the host board → **Reset tile** |
 | Finish early | **End game** |
 
-The end screen appears automatically once every tile has been played.
+The end screen appears automatically once every tile has been played. On the end screen, **Esc** goes back to setup.
 
 A game in progress survives an accidental refresh of either window.
 

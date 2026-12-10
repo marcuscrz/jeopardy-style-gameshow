@@ -3,3 +3,4 @@ node_modules/
 dist/
 games/*.bak
 games/*.tmp
+games/*.json

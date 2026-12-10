@@ -37,11 +37,14 @@ function addScore(teams, index, delta) {
   return teams.map((t, i) => (i === index ? { ...t, score: Math.max(0, t.score + delta) } : t));
 }
 
+// Played tiles can be reopened (e.g. the host went back to the board too early);
+// reopening keeps whichever team already has the tile's points.
 export function openTile(s, c, r) {
-  if (s.view === 'end' || s.played[tileKey(c, r)]) return s;
+  if (s.view === 'end') return s;
+  const key = tileKey(c, r);
   return {
     ...s,
-    played: { ...s.played, [tileKey(c, r)]: { awardedTo: null } },
+    played: s.played[key] ? s.played : { ...s.played, [key]: { awardedTo: null } },
     current: { c, r },
     view: 'question',
   };

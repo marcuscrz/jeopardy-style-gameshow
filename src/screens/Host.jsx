@@ -70,8 +70,15 @@ export default function Host() {
         if (!e.repeat) update(revealAnswer);
       } else if (e.key === 'Escape') {
         e.preventDefault();
-        if (menu) setMenu(null);
-        else update(backToBoard);
+        if (menu) {
+          setMenu(null);
+        } else if (sessionRef.current?.view === 'end') {
+          // Esc on the winner screen = "Back to setup".
+          clearSession();
+          setSession(null);
+        } else {
+          update(backToBoard);
+        }
       }
     };
     const onKeyUp = (e) => {
@@ -119,7 +126,7 @@ export default function Host() {
         Back to board
       </button>
       <button className="btn primary" onClick={backToSetup}>
-        Back to setup
+        Back to setup <kbd>Esc</kbd>
       </button>
     </>
   );
@@ -173,8 +180,8 @@ export default function Host() {
               <div className="host-idle">
                 <p>Click a tile to open it on both screens.</p>
                 <p className="muted">
-                  <kbd>Space</kbd> reveals the answer · <kbd>Esc</kbd> returns to the board · right-click a played
-                  tile to reset it
+                  <kbd>Space</kbd> reveals the answer · <kbd>Esc</kbd> returns to the board · click a played tile
+                  to reopen it · right-click a played tile to reset it
                 </p>
               </div>
             )}

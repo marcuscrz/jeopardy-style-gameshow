@@ -28,8 +28,7 @@ export default function Board({ game, played, teams, onTileClick, onTileContextM
               type={onTileClick ? 'button' : undefined}
               className={`board-tile ${entry ? 'played' : ''}`}
               style={{ gridColumn: c + 1, gridRow: r + 2 }}
-              disabled={onTileClick && entry && !onTileContextMenu ? true : undefined}
-              onClick={onTileClick && !entry ? () => onTileClick(c, r) : undefined}
+              onClick={onTileClick ? () => onTileClick(c, r) : undefined}
               onContextMenu={
                 onTileContextMenu
                   ? (e) => {
@@ -38,7 +37,7 @@ export default function Board({ game, played, teams, onTileClick, onTileContextM
                     }
                   : undefined
               }
-              title={onTileContextMenu && entry ? 'Right-click to reset this tile' : undefined}
+              title={onTileContextMenu && entry ? 'Click to reopen · right-click to reset' : undefined}
             >
               {!entry && <span className="tile-value">{tileValue(r)}</span>}
               {entry && showOwners && <span className="tile-owner">{owner ?? '—'}</span>}
